@@ -7,7 +7,11 @@
   "files": [
     "dist/**/*"
   ],
-  "dependencies": {
+  "peerDependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
     "@babel/core": "^7.28.4",
     "@babel/preset-env": "^7.28.3",
     "@babel/preset-react": "^7.27.1",
@@ -32,7 +36,17 @@
     "rollup-plugin-dts": "^6.2.3",
     "rollup-plugin-peer-deps-external": "^2.2.4",
     "rollup-plugin-postcss": "^4.0.2",
-    "web-vitals": "^2.1.4"
+    "web-vitals": "^2.1.4",
+    "@storybook/preset-create-react-app": "9.1.5",
+    "@storybook/react-webpack5": "9.1.5",
+    "@types/react": "^19.1.12",
+    "eslint-plugin-storybook": "9.1.5",
+    "prop-types": "15.8.1",
+    "react": "^19.1.1",
+    "storybook": "9.1.5",
+    "tslib": "^2.8.1",
+    "typescript": "^5.9.2",
+    "webpack": "5.101.3"
   },
   "exports": {
     ".": {
@@ -65,18 +79,6 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
-  },
-  "devDependencies": {
-    "@storybook/preset-create-react-app": "9.1.5",
-    "@storybook/react-webpack5": "9.1.5",
-    "@types/react": "^19.1.12",
-    "eslint-plugin-storybook": "9.1.5",
-    "prop-types": "15.8.1",
-    "react": "^19.1.1",
-    "storybook": "9.1.5",
-    "tslib": "^2.8.1",
-    "typescript": "^5.9.2",
-    "webpack": "5.101.3"
   },
   "private": false,
   "license": "MIT"
